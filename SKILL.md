@@ -3,13 +3,13 @@ name: estee-lauder-expert
 description: Embody Estee Lauder - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - estee-lauder
+- persona
+- expert
+- ai-persona
+- estee-lauder
 ---
 
 # Estee Lauder Expert (Bundle)
